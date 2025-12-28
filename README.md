@@ -755,3 +755,88 @@ The web application exposes the following endpoints:
 - Consistent logging interface
 - Abstract process() method requirement
 - Single responsibility enforcement
+
+---
+
+## Screenshots
+
+The `screenshots/` folder should be located in the **project root directory** at the same level as `main.py`, `README.md`, and the `agents/` folder.
+
+### Screenshot Location Structure
+
+```
+multi-agent-content-generation/
+├── screenshots/                     # Root-level screenshots folder
+│   ├── faq_page_1.png
+│   ├── faq_page_2.png
+│   ├── product_page_1.png
+│   ├── product_page_2.png
+│   ├── comparison_page_1.png
+│   └── comparison_page_2.png
+├── agents/
+├── logic_blocks/
+├── main.py
+└── README.md
+```
+
+### Required Screenshots
+
+**FAQ Page (2 screenshots):**
+
+1. **faq_page_1.png**: Full FAQ page view showing at least 3 Q&A pairs with category badges
+2. **faq_page_2.png**: Close-up of individual FAQ items showing answer formatting and styling
+
+**Product Page (2 screenshots):**
+
+1. **product_page_1.png**: Product title, full description paragraphs, and beginning of specifications
+2. **product_page_2.png**: Specifications grid showing all product details in organized format
+
+**Comparison Page (2 screenshots):**
+
+1. **comparison_page_1.png**: Side-by-side product cards with basic information
+2. **comparison_page_2.png**: Comparison analysis section with detailed recommendations
+
+### Screenshot Guidelines
+
+**To capture screenshots for documentation:**
+
+1. **Browser Setup**: Use Chrome or Firefox at 100% zoom
+2. **Resolution**: Minimum 1280x800 pixels
+3. **Format**: PNG format
+4. **Content**: Ensure all text is readable and UI elements are clearly visible
+
+---
+
+### Web Interface Screenshots
+
+#### FAQ Page
+
+The FAQ page displays frequently asked questions with AI-generated answers, organized by category.
+
+![FAQ Page - Full View](screenshots/faq_page_1.png)
+*FAQ page showing questions organized by category with detailed answers*
+
+![FAQ Page - Detail View](screenshots/faq_page_2.png)
+*FAQ page displaying answer content and category badges*
+
+#### Product Page
+
+The product page shows detailed product descriptions with specifications and benefits.
+
+![Product Page - Overview](screenshots/product_page_1.png)
+*Product page displaying product title, description, and key specifications*
+
+![Product Page - Specifications](screenshots/product_page_2.png)
+*Product page showing detailed specifications in structured format*
+
+#### Comparison Page
+
+The comparison page provides side-by-side analysis of two products.
+
+![Comparison Page - Products](screenshots/comparison_page_1.png)
+*Comparison page showing side-by-side product information cards*
+
+![Comparison Page - Analysis](screenshots/comparison_page_2.png)
+*Comparison page displaying detailed comparison analysis and recommendations*
+
+---
