@@ -765,14 +765,17 @@ The `screenshots/` folder should be located in the **project root directory** at
 ### Screenshot Location Structure
 
 ```
-multi-agent-content-generation/
-├── screenshots/                     # Root-level screenshots folder
-│   ├── faq_page_1.png
-│   ├── faq_page_2.png
-│   ├── product_page_1.png
-│   ├── product_page_2.png
-│   ├── comparison_page_1.png
-│   └── comparison_page_2.png
+Kasparro-Agentic-Dhanush-P/
+├── multi-agent-content-generation/
+│   └── screenshots/                 # Screenshots folder location
+│       ├── faq_page_1.png
+│       ├── faq_page_2.png
+│       ├── product_page_1.png
+│       ├── product_page_2.png
+│       ├── comparison_page_1.png
+│       ├── comparison_page_2.png
+│       ├── questions_page_1.png
+│       └── questions_page_2.png
 ├── agents/
 ├── logic_blocks/
 ├── main.py
@@ -813,30 +816,30 @@ multi-agent-content-generation/
 
 The FAQ page displays frequently asked questions with AI-generated answers, organized by category.
 
-![FAQ Page - Full View](screenshots/faq_page_1.png)
+![FAQ Page - Full View](multi-agent-content-generation/screenshots/faq_page_1.png)
 *FAQ page showing questions organized by category with detailed answers*
 
-![FAQ Page - Detail View](screenshots/faq_page_2.png)
+![FAQ Page - Detail View](multi-agent-content-generation/screenshots/faq_page_2.png)
 *FAQ page displaying answer content and category badges*
 
 #### Product Page
 
 The product page shows detailed product descriptions with specifications and benefits.
 
-![Product Page - Overview](screenshots/product_page_1.png)
+![Product Page - Overview](multi-agent-content-generation/screenshots/product_page_1.png)
 *Product page displaying product title, description, and key specifications*
 
-![Product Page - Specifications](screenshots/product_page_2.png)
+![Product Page - Specifications](multi-agent-content-generation/screenshots/product_page_2.png)
 *Product page showing detailed specifications in structured format*
 
 #### Comparison Page
 
 The comparison page provides side-by-side analysis of two products.
 
-![Comparison Page - Products](screenshots/comparison_page_1.png)
+![Comparison Page - Products](multi-agent-content-generation/screenshots/comparison_page_1.png)
 *Comparison page showing side-by-side product information cards*
 
-![Comparison Page - Analysis](screenshots/comparison_page_2.png)
+![Comparison Page - Analysis](multi-agent-content-generation/screenshots/comparison_page_2.png)
 *Comparison page displaying detailed comparison analysis and recommendations*
 
 ---
